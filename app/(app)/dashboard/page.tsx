@@ -366,7 +366,7 @@ export default function DashboardPage() {
                       paddingAngle={3}
                       dataKey="value"
                     >
-                      {sentimentData.map((entry, index) => (
+                      {sentimentData.filter(s => s.value > 0).map((entry, index) => (
                         <Cell key={`cell-${index}`} fill={entry.color} />
                       ))}
                     </Pie>
